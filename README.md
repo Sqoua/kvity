@@ -2,7 +2,7 @@
 
 Editorial landing page for a Kyiv-based floral subscription service, designed with a focus on calm visual hierarchy, glassmorphism UI, and responsive micro-interactions.
 
-🔗 [Live Demo](https://github.io)
+🔗 [Live Demo](https://sqoua.github.io/kvity/)
 
 ## Key Features
 
