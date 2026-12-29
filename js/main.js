@@ -75,11 +75,11 @@
   "Червоний букет на ресепшені студії"
  ],
  "eName": [
-  "Please enter your name",
+  "Enter your name",
   "Вкажіть ім’я"
  ],
  "ePhone": [
-  "Please enter a valid phone number",
+  "Enter a valid phone number",
   "Вкажіть коректний номер телефону"
  ],
  "metaDesc": [
