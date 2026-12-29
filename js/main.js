@@ -479,7 +479,7 @@
   "Передача третім особам"
  ],
  "t94": [
-  "We never sell your data. We share only what is needed with couriers and payment providers who help us fulfil your order, or when the law requires it.",
+  "We never sell your data. We share only what is needed with couriers and payment providers who help us fulfil your order, or as required by law.",
   "Ми ніколи не продаємо ваші дані. Передаємо лише необхідне кур’єрам і платіжним сервісам, які допомагають виконати замовлення, або коли цього вимагає закон."
  ],
  "t95": [
