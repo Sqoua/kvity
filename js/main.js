@@ -487,7 +487,7 @@
   "Зберігання та безпека"
  ],
  "t96": [
-  "We keep your data for as long as your account is active or as long as the law requires, and protect it with reasonable technical and organisational measures.",
+  "We keep your data for as long as your account is active or as long as the law requires, and protect it with technical and organisational measures.",
   "Ми зберігаємо дані, поки ваш акаунт активний або поки цього вимагає закон, і захищаємо їх належними технічними й організаційними заходами."
  ],
  "t97": [
