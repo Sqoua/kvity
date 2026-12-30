@@ -127,7 +127,7 @@
   "Три кроки до"
  ],
  "t12": [
-  "a room in bloom",
+  "a\u00a0room in\u00a0bloom",
   "квітів навколо"
  ],
  "t13": [
@@ -904,6 +904,8 @@
       if (e.key === 'Escape') { closePolicy(); setMenu(false); }
       trapTab(e);
     });
+
+    document.addEventListener('touchstart', function () {}, { passive: true });   // lets iOS Safari apply :active
 
     var order = $('#order'), news = $('#news');
     if (order) order.addEventListener('submit', submitOrder);
