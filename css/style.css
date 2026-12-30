@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}a:hover{color:#C4697A}
 .cur.ca{margin-left:7px}
 .cur.cb{margin-right:.05em}
 .plan:hover,.plan:focus-within{scale:1.04;z-index:6;filter:drop-shadow(0 22px 28px rgba(13,19,12,.35));border-color:transparent!important}
-@media (max-width:768px){#plans .plan{display:flex;flex-direction:column;justify-content:space-between;min-height:310px}}
+@media (max-width:768px){#plans .plan{display:flex;flex-direction:column;justify-content:space-between;min-height:370px}}
 .rev{position:relative;z-index:2;flex:0 1 320px;box-sizing:border-box;min-height:220px;margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:16px;background:#FCF9F6;border:1px solid #CDBBAB;border-radius:24px;padding:26px 28px;box-shadow:0 18px 40px rgba(27,37,25,.2);will-change:translate;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity 1s ease,translate .25s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
 .stp{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),opacity 1s ease}
 .rvl{opacity:0;transform:translateY(72px)}
