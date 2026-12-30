@@ -618,7 +618,7 @@
   function showToast(kind, ms) {
     clearTimeout(toastTimer);
     if (toast && toastKind === kind) toast.classList.remove('pop-out');
-    else { dropToast(); toast = mount('tpl-toast-' + kind, live); toastKind = kind; }
+    else { dropToast(); toast = mount('tpl-toast-' + kind, live); toastKind = kind; $$('[data-i]', toast).forEach(function (el) { el.textContent = tr(el.dataset.i); }); }
     toastTimer = setTimeout(function () {
       if (toast) toast.classList.add('pop-out');
       toastTimer = setTimeout(dropToast, 450);
