@@ -143,7 +143,8 @@ html{overflow-anchor:none}
 .pl::-webkit-scrollbar{display:none}
 .pl>.plan{flex:0 0 min(72vw,400px);scroll-snap-align:center;animation:none!important;opacity:1!important;translate:none!important}
 .pl>.plan:nth-child(2){order:-1}
-.pl>.plan{display:flex;flex-direction:column;align-items:center;padding:52px 28px 30px!important}
+.pl>.plan{display:flex;flex-direction:column;align-items:center;margin:23px 0;padding:52px 28px 30px!important}
+.pl>.plan:nth-child(2){margin:0;padding:64px 28px 43px!important}
 .pl>.plan>.pr{line-height:59px}
 .pl>.plan>p:not(.pr){flex:1;margin:10px 0 30px!important}
 .pl>.plan>.btn{margin-top:auto!important}
@@ -182,8 +183,9 @@ section h2.s.wh{font-size:60px!important}
 .rh{font-size:44px!important;line-height:1.05;padding:0 24px}
 .rh i{display:block}
 .hh{text-wrap:balance}
+.dbr{display:none}
 .totop{display:none}
-.rev .pic[src*="review-desk"]{object-position:78% 50%!important}
+.rev .pic[src*="review-desk"]{object-position:70% 50%!important}
 img[data-iv=t]{height:300px!important;right:-78px!important;top:-66px!important}
 img[data-iv=b]{height:280px!important;left:-84px!important;bottom:-132px!important}
 .fg{grid-template-columns:1fr 1fr!important;gap:36px 20px!important;font-size:16px!important}
@@ -194,8 +196,11 @@ img[data-iv=b]{height:280px!important;left:-84px!important;bottom:-132px!importa
 .ft .lg{order:1}
 .ft>span{order:2;flex-basis:100%}
 .hp{font-size:17px!important;max-width:84%!important;margin:22px 0 24px!important}
-.hc{justify-content:flex-end!important;padding-bottom:64px!important;padding-left:36px!important}
+.hc{justify-content:flex-end!important;padding-bottom:109px!important;padding-left:36px!important}
 .lg{height:44px;padding:0 14px!important;font-size:16px!important;box-sizing:border-box}
+.tb .lg,footer .lg{padding:2.6px 14px 0!important}
+.btn:active,.hb:active{background:#9E4B5A!important;border-color:#9E4B5A!important;color:#fff!important}
+.btn,.soc,.bg{transition:background-color .15s,color .15s,border-color .15s,scale .14s ease-out}
 .hbtn{padding:14px 20px!important;font-size:15.5px!important;white-space:nowrap}
 .gl{left:auto!important;right:-4%!important;width:88%!important;top:70px!important}
 .soc:active,.bg:active,.totop:active,.btn.lg:active,.btn.px:active{scale:.96;background:#9E4B5A!important;border-color:transparent!important}
@@ -205,11 +210,14 @@ img[data-iv=b]{height:280px!important;left:-84px!important;bottom:-132px!importa
 }
 
 @media (max-width:600px){
-img[data-iv=t]{right:-102px!important}
+img[data-iv=t]{right:-112px!important}
 }
 
 /* ===== Added during the pre-publication audit (technical only, no visual changes) ===== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+*{-webkit-tap-highlight-color:transparent}
+/* UA/EN label: Mariupol sits ~1.7px high in the capsule, nudge it to the optical centre */
+@media (min-width:761px){.tb .lg{padding-top:12.7px!important;padding-bottom:9.3px!important}footer .lg{padding-top:9.7px!important;padding-bottom:6.3px!important}}
 img{height:auto}
 img.fl{width:auto}
 .hny{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
