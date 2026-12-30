@@ -876,6 +876,12 @@
       if (!t || !t.closest) return;
       var plan = t.closest('a[data-plan]');
       if (plan) { var sel = $('#planSel'), v = plan.getAttribute('data-plan'); if (sel && v) sel.value = v; }
+      // reviews on touch / narrow screens: tap the photo to open it, tap again or anywhere else to close
+      if (!window.matchMedia('(hover:hover) and (min-width:761px)').matches) {
+        var hit = t.closest('.rev .av, .rev .pic'), card = hit && hit.closest('.rev');
+        $$('.rev.open').forEach(function (r) { if (r !== card) r.classList.remove('open'); });
+        if (card) card.classList.toggle('open');
+      }
       var a = t.closest('a[href="#"]');                      // placeholder links (socials) must not jump to the top
       if (a) e.preventDefault();
       var act = t.closest('[data-act]');
