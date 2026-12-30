@@ -202,6 +202,7 @@ img.fl{width:auto}
 /* letter-spacing .015em is set on #app (Mariupol); serif faces and form controls are handled here */
 .s,.pr{letter-spacing:normal}
 button,input,select,textarea{letter-spacing:inherit}
+#work figcaption{font-size:19px}
 /* keyboard focus: visible ring that adapts to light and dark backgrounds */
 a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 [role=dialog]:focus{outline:none}
