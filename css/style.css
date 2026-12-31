@@ -202,8 +202,8 @@ img[data-iv=b]{height:280px!important;left:-84px!important;bottom:-132px!importa
 .tb .lg,footer .lg{padding:2.6px 14px 0!important}
 .btn:active{background:#2F3B2C;border-color:#2F3B2C;color:#F7F2EE}
 .hb:active{background:#9E4B5A;border-color:#9E4B5A;color:#fff}
-.btn,.btn.px,.soc,.bg{transition:background-color .08s,color .08s,border-color .08s,scale .08s ease-out}
-.btn:active,.btn.px:active,.soc:active,.bg:active{transition-duration:.08s!important}
+/* one press animation for every button (Send request, UA/EN, plans, socials, burger) */
+.btn,.btn.px,.btn.lg,.soc,.bg,#order .btn{transition:background-color .08s ease-out,color .08s ease-out,border-color .08s ease-out,scale .12s ease-out!important;will-change:scale}
 .btn:active,.soc:active,.bg:active,.totop:active,button:not(.sb):active{scale:.97}
 .hbtn{padding:14px 20px!important;font-size:15.5px!important;white-space:nowrap}
 .gl{left:auto!important;right:-4%!important;width:97%!important;top:100px!important}
@@ -221,6 +221,7 @@ img[data-iv=t]{right:-112px!important}
 /* touch feedback: JS adds .pressed on pointerdown and keeps it >=140ms, so it stays visible even if focus/keyboard interrupts the tap */
 @media (max-width:760px),(hover:none){
 .btn.pressed{background:#2F3B2C;border-color:#2F3B2C;color:#F7F2EE;scale:.97}
+.mn a.pressed{color:#F2A7B0;scale:.97}
 .btn.lg.pressed,.btn.px.pressed,.hb.pressed,.soc.pressed,.bg.pressed{background:#9E4B5A!important;border-color:#9E4B5A!important;color:#fff!important;scale:.97}
 }
 
