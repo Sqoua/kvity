@@ -893,6 +893,7 @@
         case 'policy-open': openPolicy(); break;
         case 'policy-close': closePolicy(); break;
         case 'top': window.scrollTo({ top: 0, behavior: 'smooth' }); break;
+        case 'home': e.preventDefault(); setMenu(false); window.scrollTo({ top: 0, behavior: 'smooth' }); if (location.hash) history.replaceState(null, '', location.pathname + location.search); break;
       }
     });
     document.addEventListener('mousedown', function (e) {
