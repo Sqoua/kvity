@@ -907,6 +907,16 @@
     });
 
     document.addEventListener('touchstart', function () {}, { passive: true });   // lets iOS Safari apply :active
+    // visible press state for buttons (see .pressed in style.css): stays at least 140 ms, survives focus/keyboard changes
+    document.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'mouse' || !e.target.closest) return;
+      var b = e.target.closest('.btn, .soc, .bg');
+      if (b) { b.classList.add('pressed'); b._pt = Date.now(); }
+    }, { passive: true });
+    var unpress = function () {
+      $$('.pressed').forEach(function (b) { setTimeout(function () { b.classList.remove('pressed'); }, Math.max(0, 140 - (Date.now() - (b._pt || 0)))); });
+    };
+    ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach(function (n) { document.addEventListener(n, unpress, { passive: true }); });
 
     var order = $('#order'), news = $('#news');
     if (order) order.addEventListener('submit', submitOrder);
