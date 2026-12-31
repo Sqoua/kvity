@@ -602,11 +602,15 @@
     burger.setAttribute('data-open', on ? '1' : '0');
     burger.setAttribute('aria-expanded', on ? 'true' : 'false');
     if (on) {
+      $$('.mo.closing, .mn.closing').forEach(function (n) { n.remove(); });   // reopened while the old one was still fading out
       overlay = mount('tpl-mo', app, tb);
       mobileMenu = mount('tpl-mn', hdr);
     } else {
-      if (overlay) overlay.remove(); if (mobileMenu) mobileMenu.remove();
+      // fade out in 160 ms (see .closing in style.css), then remove
+      var o = overlay, m = mobileMenu;
       overlay = mobileMenu = null;
+      [o, m].forEach(function (n) { if (n) n.classList.add('closing'); });
+      setTimeout(function () { [o, m].forEach(function (n) { if (n) n.remove(); }); }, 170);
     }
   }
 
