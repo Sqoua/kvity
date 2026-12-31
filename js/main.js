@@ -891,7 +891,10 @@
       switch (act.getAttribute('data-act')) {
         case 'lang': toggleLang(act); break;
         case 'menu': setMenu(!S.menu); break;
-        case 'menu-close': setMenu(false); break;
+        case 'menu-close':
+          // tapping a menu link: let the press feedback show for a moment before the menu closes
+          if (t.closest('.mn a')) setTimeout(function () { setMenu(false); }, 120); else setMenu(false);
+          break;
         case 'policy-open': openPolicy(); break;
         case 'policy-close': closePolicy(); break;
         case 'top': window.scrollTo({ top: 0, behavior: 'smooth' }); break;
@@ -912,7 +915,7 @@
     // visible press state for buttons (see .pressed in style.css): stays at least 140 ms, survives focus/keyboard changes
     document.addEventListener('pointerdown', function (e) {
       if (e.pointerType === 'mouse' || !e.target.closest) return;
-      var b = e.target.closest('.btn, .soc, .bg');
+      var b = e.target.closest('.btn, .soc, .bg, .mn a');
       if (b) { b.classList.add('pressed'); b._pt = Date.now(); }
     }, { passive: true });
     var unpress = function () {
