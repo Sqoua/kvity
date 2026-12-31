@@ -13,6 +13,7 @@ a{color:inherit;text-decoration:none}
 .nv a,.mn a{display:inline-block;transition:color .2s ease-out,scale .13s ease-out}
 @media (hover:hover) and (min-width:761px){.nv a:hover,.mn a:hover{color:#F2A7B0}}
 .nv a:active,.mn a:active{scale:.97}
+.mn a:active{color:#F2A7B0;transition-duration:.08s}
 .w{max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
 .s{font-family:'Fanwood Text','EB Garamond',serif;font-weight:400;margin:0;line-height:1.05}
 .btn{display:inline-block;box-sizing:border-box;border-radius:40px;border:1px solid transparent;padding:13px 32px;cursor:pointer;transition:background-color .35s,color .35s,border-color .35s,scale .14s ease-out}
@@ -134,7 +135,7 @@ html{overflow-anchor:none}
 .mo{display:block;position:fixed;inset:0;z-index:39;background:rgba(20,16,14,.4);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);animation:moin .12s ease-out both}
 @keyframes moin{from{opacity:0}to{opacity:1}}
 .mn{display:flex;flex-direction:column;gap:2px;position:absolute;top:84px;right:24px;min-width:210px;padding:14px 24px;border-radius:24px;background:rgba(13,19,12,.6);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.3);font-size:19px}
-.mn a{padding:9px 0}
+.mn a{padding:9px 0;transition-duration:.1s}
 .bg{transition:background-color .35s,border-color .35s,scale .14s ease-out}
 @media (hover:hover) and (min-width:761px){.bg:hover,.bg:focus-visible{background:#9E4B5A;border-color:#9E4B5A}}
 }
@@ -214,6 +215,7 @@ img[data-iv=b]{height:280px!important;left:-84px!important;bottom:-132px!importa
 
 @media (max-width:600px){
 img[data-iv=t]{right:-112px!important}
+.gl{scale:.95;transform-origin:100% 0}
 }
 
 /* touch feedback: JS adds .pressed on pointerdown and keeps it >=140ms, so it stays visible even if focus/keyboard interrupts the tap */
