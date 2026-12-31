@@ -199,10 +199,12 @@ img[data-iv=b]{height:280px!important;left:-84px!important;bottom:-132px!importa
 .hc{justify-content:flex-end!important;padding-bottom:109px!important;padding-left:36px!important}
 .lg{height:44px;padding:0 14px!important;font-size:16px!important;box-sizing:border-box}
 .tb .lg,footer .lg{padding:2.6px 14px 0!important}
-.btn:active,.hb:active{background:#9E4B5A!important;border-color:#9E4B5A!important;color:#fff!important}
+.btn:active{background:#2F3B2C;border-color:#2F3B2C;color:#F7F2EE}
+.hb:active{background:#9E4B5A;border-color:#9E4B5A;color:#fff}
 .btn,.soc,.bg{transition:background-color .15s,color .15s,border-color .15s,scale .14s ease-out}
+.btn:active,.soc:active,.bg:active{transition-duration:.04s!important}
 .hbtn{padding:14px 20px!important;font-size:15.5px!important;white-space:nowrap}
-.gl{left:auto!important;right:-4%!important;width:88%!important;top:70px!important}
+.gl{left:auto!important;right:-4%!important;width:97%!important;top:100px!important}
 .soc:active,.bg:active,.totop:active,.btn.lg:active,.btn.px:active{scale:.96;background:#9E4B5A!important;border-color:transparent!important}
 #work .z{overflow:hidden;border-radius:32px;box-shadow:0 -10px 50px rgba(10,15,9,.35)}
 #work .z img{box-shadow:none!important;transform-origin:50% 100%;scale:1.3}
@@ -216,6 +218,8 @@ img[data-iv=t]{right:-112px!important}
 /* ===== Added during the pre-publication audit (technical only, no visual changes) ===== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 *{-webkit-tap-highlight-color:transparent}
+.logo{display:block;color:inherit}
+.logo:hover{color:inherit}
 /* UA/EN label: Mariupol sits ~1.7px high in the capsule, nudge it to the optical centre */
 @media (min-width:761px){.tb .lg{padding-top:12.7px!important;padding-bottom:9.3px!important}footer .lg{padding-top:9.7px!important;padding-bottom:6.3px!important}}
 img{height:auto}
