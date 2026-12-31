@@ -740,7 +740,9 @@
   /* ---------------------------------------------------------------
      Scroll / pointer effects (buds, photo stack, header)
      --------------------------------------------------------------- */
-  var mx = -9999, my = -9999, raf = 0, lastY, dir = 0;
+  // pointer-driven effects (hero parallax, buds pushed by the cursor) only for a real mouse; on touch screens a tap must not move anything
+  var FINE = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var mx = -9999, my = FINE ? -9999 : 9999, raf = 0, lastY, dir = 0;
   function tick() { if (raf) return; raf = requestAnimationFrame(function () { raf = 0; frame(); }); }
   function frame() {
     var vh = window.innerHeight;
@@ -925,7 +927,7 @@
     if (ta) ta.addEventListener('input', function () { fitTa(ta); });
 
     var hero = $('[data-hero]');
-    if (hero) {
+    if (hero && FINE) {
       hero.addEventListener('mousemove', function (e) {
         if (still()) return;
         var r = hero.getBoundingClientRect();
@@ -961,7 +963,7 @@
 
     window.addEventListener('scroll', tick, true);
     window.addEventListener('resize', tick);
-    window.addEventListener('mousemove', function (e) { mx = e.clientX; my = e.clientY; tick(); });
+    if (FINE) window.addEventListener('mousemove', function (e) { mx = e.clientX; my = e.clientY; tick(); });
     // carousel dots (plans / reviews on small screens)
     window.addEventListener('scroll', function (e) {
       var pl = e.target;
